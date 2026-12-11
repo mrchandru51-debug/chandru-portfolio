@@ -1,56 +1,50 @@
-# CHANDRU M. – Personal Portfolio
+# CHANDRU M – Developer Portfolio
 
-Welcome to my personal portfolio!
-
-I am a BE Computer Science Engineering graduate aspiring to build my career in software development.
+Welcome to my personal portfolio! This website showcases my skills, education, and project as a Computer Science and Engineering student.
 
 ## About Me
 
-I am interested in programming, software development and learning new technologies. This portfolio showcases my skills, projects and professional profile.
+I am a Computer Science and Engineering student interested in software development and learning new technologies.
 
-## Technologies Used
+## Skills
 
+- Python
+- Java
 - HTML
 - CSS
 - JavaScript
+- MySQL
 
-## My Projects
+## Projects
 
-### 1. Expense Tracker (CLI)
+### Expense Tracker (CLI)
 
 A command-line application developed using Python.
 
-Features:
+**Features:**
 
 - Add expenses
 - View expenses
 
-### 2. Online Shopping Cart
+**GitHub Repository:**
+[https://github.com/mrchandru51-debug/expensetracker](https://github.com/mrchandru51-debug/expensetracker)
 
-An application developed using Java, JDBC and MySQL.
+## Education
 
-Features:
-
-- Add products
-- Add products to cart
-- Remove products from cart
-
-## Portfolio Features
-
-- About Me
-- Technical Skills
-- Projects
-- Education
-- Contact Information
-- Resume Download
-
-## Live Portfolio
-
-[Visit My Portfolio](https://mrchandru51-debug.github.io/chandru-portfolio/)
+- **Degree:** B.E. Computer Science and Engineering
+- **College:** Mailam Engineering College
+- **Graduation Year:** 2027
+- **CGPA:** 8.43
 
 ## Contact
 
-- GitHub: [https://github.com/mrchandru51-debug](https://github.com/mrchandru51-debug)
-- LinkedIn: [https://www.linkedin.com/in/chandru-m-b873ab299/](https://www.linkedin.com/in/chandru-m-b873ab299/)
+- **GitHub:** [https://github.com/mrchandru51-debug](https://github.com/mrchandru51-debug)
+- **LinkedIn:** [https://www.linkedin.com/in/chandru-m-b873ab299/](https://www.linkedin.com/in/chandru-m-b873ab299/)
 
-Thank you for visiting my portfolio!
+## Live Portfolio
+
+[https://mrchandru51-debug.github.io/chandru-portfolio/](https://mrchandru51-debug.github.io/chandru-portfolio/)
+
+---
+
+© 2026 Chandru. All Rights Reserved.
