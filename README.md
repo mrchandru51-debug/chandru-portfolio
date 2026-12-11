@@ -43,7 +43,7 @@ A command-line application developed using Python.
 
 ## Live Portfolio
 
-[https://mrchandru51-debug.github.io/chandru-portfolio/](https://mrchandru51-debug.github.io/chandru-portfolio/)
+[https://mrchandru51-debug.github.io/chandru-portfolio/](https://https://mrchandru51-debug.github.io/chandru-portfolio/)
 
 ---
 
